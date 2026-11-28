@@ -838,6 +838,11 @@ text-decoration: underline;
   
   <script>
   
+  document.addEventListener('contextmenu', function(event) {
+event.preventDefault();
+alert('Right-click is disabled!');
+});
+  
    // Programmatic jumping without sliding
    const scroller = document.getElementById('main-scroller');
     const dotButtons = document.querySelectorAll('.dot-button');
